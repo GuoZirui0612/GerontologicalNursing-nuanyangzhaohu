@@ -27,24 +27,9 @@
 
 ## 本地使用
 
-下载后双击 `index.html`，用浏览器打开即可。首次进入填写姓名和学号/工号，会自动建立本机账号。
-
-## 发布到 GitHub Pages
-
-1. 登录 GitHub，点击右上角 **+ → New repository**。
-2. 仓库名可填 `elder-care`，选择 **Public**，点击 **Create repository**。不要勾选自动创建 README。
-3. 在仓库页面点击 **Add file → Upload files**。
-4. 上传本文件夹中的 `index.html`、`README.md`、`LICENSE`、`icon.png` 和 `favicon.ico`，点击 **Commit changes**。
-5. 进入仓库 **Settings → Pages**：
-   - Source 选择 **Deploy from a branch**
-   - Branch 选择 **main**，目录选择 **/(root)**
-   - 点击 **Save**
-6. 等待 1～2 分钟，访问：
-   `https://你的GitHub用户名.github.io/elder-care/`
-
-## 更新网页
-
-以后修改了 `index.html`，在仓库中重新上传并覆盖旧文件，提交后 GitHub Pages 会自动更新。
+下载后双击 `index.html`，用浏览器打开即可。
+或者安装app（仅支持安卓）
+首次进入填写姓名和学号/工号，会自动建立本机账号。
 
 ## 数据说明
 
@@ -74,5 +59,3 @@
 ## 协议
 
 本项目采用 [MIT License](./LICENSE) 开源协议。
-
-> （注：部分内容由豆包 AI 生成）
